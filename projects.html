@@ -3,96 +3,241 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DIPA DAS | Projects</title>
+    <title>Dipa Das | Projects &amp; Collaborations</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
     <header>
         <nav>
-            <div class="logo">dipadas</div>
+            <div class="logo">dipa<span>das</span></div>
             <ul class="nav-links">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="about.html" class="nav-link">About</a></li>
                 <li><a href="skills.html" class="nav-link">Skills</a></li>
-                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
                 <li><a href="experience.html" class="nav-link">Experience</a></li>
                 <li><a href="achievements.html" class="nav-link">Achievements</a></li>
             </ul>
-            <a href="mailto:dadipa011@gmail.com?subject=Hello&body=I want to contact you" class="talk-btn">Let's Talk</a>
+            <a href="mailto:dadipa011@gmail.com?subject=Hello%20Dipa&body=I%20would%20like%20to%20connect%20with%20you." class="talk-btn">Let's Talk</a>
         </nav>
     </header>
 
     <main>
         <div class="bg-text" id="bg-text">PROJECTS</div>
-        
-        <!-- Persistent Hero Section -->
-        <section id="home" class="content-section">
-            <div class="hero">
-                <div class="hero-content">
-                    <h2>HI, I AM <span>DIPA</span></h2>
-                                        <p>Software Engineer specializing in Java, Python & AI Systems</p>
-                   
-                </div>
 
-                <div class="hero-image-container">
-                    <div class="badge badge-experience">
-                        <i class="fa-solid fa-star" style="color: #008080;"></i>
-                        <div>
-                            <strong>BEGINNER LEVEL</strong>
-                        </div>
-                    </div>
+        <!-- Featured Projects from CV -->
+        <section id="projects" class="section page-top-section content-section">
+            <h1 class="section-title">FEATURED <span>PROJECTS</span></h1>
+            <p class="section-lead">Full-stack platforms, AI conversational agents, collaborative team software, desktop games, and cross-platform mobile applications.</p>
 
-                    <div class="image-wrapper">
-                        <img src="dipa.jpg" alt="dipa Profile">
+            <div class="projects-grid">
+                <!-- LearnSphere -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span class="year">2026 &bull; Full-Stack &amp; AI</span>
                     </div>
+                    <h3>LearnSphere &ndash; AI-Powered Personalized Learning &amp; Study Buddy Platform</h3>
+                    <ul class="cv-list">
+                        <li>Engineered a full-stack educational platform supporting adaptive assessments, weakness analysis, and personalized study roadmaps.</li>
+                        <li>Built real-time communication features with Socket.io for live study buddy sessions, notifications, and an admin management portal.</li>
+                        <li>Implemented secure user authentication using JWT and bcryptjs alongside a zero-setup hybrid database fallback architecture.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express.js (v5)</span>
+                        <span class="tech-tag">React (Vite)</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">Socket.io</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/learnsphere-backend-10-" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Backend Repo</a>
+                    </div>
+                </article>
 
-                    <div class="badge badge-availability">
-                        <div class="status-dot"></div>
-                        <div>
-                            <span>Availability</span>
-                            <strong>OPEN TO WORK</strong>
-                        </div>
+                <!-- AI Voice Chatbot -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-microphone-lines"></i>
+                        <span class="year">2026 &bull; Generative AI</span>
                     </div>
-                </div>
+                    <h3>AI Voice Chatbot &amp; Conversational Assistant</h3>
+                    <ul class="cv-list">
+                        <li>Developed an interactive bidirectional voice assistant combining Speech-to-Text (STT) input and Text-to-Speech (TTS) audio output.</li>
+                        <li>Integrated LangChain prompt templates and ChatGroq LLM pipelines with dynamic message history for contextual dialogue.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">ChatGroq</span>
+                        <span class="tech-tag">SpeechRecognition</span>
+                        <span class="tech-tag">pyttsx3</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/voice_chatbot-python" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </article>
+
+                <!-- Funz Collaboration -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-people-group"></i>
+                        <span class="year">2026 &bull; Team Collaboration</span>
+                    </div>
+                    <h3>Funz &ndash; Collaborative Software Project</h3>
+                    <ul class="cv-list">
+                        <li>Collaborated in designing and implementing core application features, UI components, and repository workflows for the Funz platform.</li>
+                        <li>Coordinated feature development, testing, and version control integration across team milestones in a shared private codebase.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Full-Stack Collaboration</span>
+                        <span class="tech-tag">Git &amp; GitHub Workflow</span>
+                        <span class="tech-tag">Team Milestones</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-badge-muted"><i class="fa-solid fa-lock"></i> Private Collaborative Codebase</span>
+                    </div>
+                </article>
+
+                <!-- GardenStealth -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <span class="year">2026 &bull; Desktop Game</span>
+                    </div>
+                    <h3>GardenStealth &ndash; 2D Stealth Strategy Desktop Game</h3>
+                    <ul class="cv-list">
+                        <li>Built a tile-based 2D stealth game featuring player movement, enemy patrol logic, collision detection, and progressive level systems.</li>
+                        <li>Applied structured OOP design patterns, custom game loops, keyboard event handling, and formal software documentation.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">OOP</span>
+                        <span class="tech-tag">NetBeans</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/GardenStealth-spl-" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </article>
+
+                <!-- Fruit Game -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span class="year">2026 &bull; Mobile App</span>
+                    </div>
+                    <h3>Fruit Game &ndash; Cross-Platform Mobile Application</h3>
+                    <ul class="cv-list">
+                        <li>Created a responsive cross-platform mobile application utilizing Flutter widget trees, interactive assets, and smooth state updates.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Dart</span>
+                        <span class="tech-tag">Cross-Platform UI</span>
+                        <span class="tech-tag">State Management</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/fruit_game-pratice-" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </article>
+
+                <!-- Personal Portfolio -->
+                <article class="achievement-card project-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-globe"></i>
+                        <span class="year">2026 &bull; Web Design</span>
+                    </div>
+                    <h3>Personal Developer Portfolio Website</h3>
+                    <ul class="cv-list">
+                        <li>Designed and built a multi-page personal developer portfolio showcasing technical skills, software projects, work experience, and competition achievements.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Responsive Web Design</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://dipadas0034.github.io/dipadas-portfolio/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site</a>
+                        <a href="https://github.com/dipadas0034/dipadas-portfolio" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Specific Section Content -->
-        <section id="projects" class="content-section">
-            <div class="section">
-                <h2 class="section-title">SELECTED WORKS</h2>
-                <div class="achievements-grid">
+        <!-- Additional GitHub Repositories & Open-Source / Collaboration Works -->
+        <section class="section">
+            <h2 class="section-title">GITHUB REPOS &amp; <span>COLLABORATIONS</span></h2>
+            <p class="section-lead">Additional public repositories, competitive programming archives, internship builds, and open-source explorations on GitHub.</p>
 
-    <div class="achievement-card">
-        <i class="fa-solid fa-gamepad"></i>
-        <h3>Java 2D Game Development</h3>
-        <p>A tile-based stealth game built with Java including player movement, monsters, collision detection and level system.</p>
-    </div>
+            <div class="skills-grid">
+                <article class="achievement-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-terminal"></i>
+                        <span class="year">C &amp; Python</span>
+                    </div>
+                    <h3>Algorithmic Problem Solving (UVa)</h3>
+                    <p>Competitive programming and data structures solutions practiced in C and Python across classic algorithmic problems.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/uva-problms" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> uva-problms</a>
+                        <a href="https://github.com/dipadas0034/25-uva-problems" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> 25-uva-problems</a>
+                    </div>
+                </article>
 
-    <div class="achievement-card">
-        <i class="fa-solid fa-robot"></i>
-        <h3>AI Agent Development</h3>
-        <p>Built intelligent AI agents using Python and LangChain for automation, chatbot systems and local AI tools.</p>
-    </div>
+                <article class="achievement-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span class="year">Internship &amp; Web</span>
+                    </div>
+                    <h3>Brainwave Matrix &amp; Web Tech Builds</h3>
+                    <p>Internship tasks and PHP/web technology coursework exploring frontend layouts, forms, and server-side scripting.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/Brainwave_Matrix_Intern" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Brainwave_Matrix_Intern</a>
+                        <a href="https://github.com/dipadas0034/WebTechnology" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> WebTechnology</a>
+                    </div>
+                </article>
 
-    <div class="achievement-card">
-        <i class="fa-solid fa-diagram-project"></i>
-        <h3>Algorithm & Problem Solving</h3>
-        <p>Implemented multiple algorithmic solutions including sorting, searching and data structure based problem solving.</p>
-    </div>
+                <article class="achievement-card">
+                    <div class="project-card-top">
+                        <i class="fa-brands fa-python"></i>
+                        <span class="year">Python Apps</span>
+                    </div>
+                    <h3>Python Interactive &amp; Utility Apps</h3>
+                    <p>Hands-on Python practice builds including Tic-Tac-Toe, a To-Do List manager, and a Simple Calculator.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/tic_tac_toe" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> tic_tac_toe</a>
+                        <a href="https://github.com/dipadas0034/ToDoList-dipa" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> ToDoList-dipa</a>
+                        <a href="https://github.com/dipadas0034/SimpleCalculator-dipa-" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> SimpleCalculator</a>
+                    </div>
+                </article>
 
-</div>
+                <article class="achievement-card">
+                    <div class="project-card-top">
+                        <i class="fa-solid fa-code-fork"></i>
+                        <span class="year">Open Source Fork</span>
+                    </div>
+                    <h3>Express.js Framework Exploration</h3>
+                    <p>Forked and studied the Express.js repository architecture alongside Node.js backend API development.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/dipadas0034/express1001-" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> express1001-</a>
+                        <a href="https://github.com/dipadas0034?tab=repositories" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> All 23+ Repos</a>
+                    </div>
+                </article>
             </div>
         </section>
 
         <section class="social-links-footer">
             <span>Connect</span>
             <div class="social-icons-footer">
-                <a href="https://www.linkedin.com/in/dipa-das-a8a85934b/" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://github.com/dipadas0034" class="social-icon"><i class="fa-brands fa-github"></i></a>
-                <a href="mailto:dadipa011@gmail.com?subject=Hello&body=I want to contact you" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/dipa-das-a8a85934b/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/dipadas0034" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:dadipa011@gmail.com?subject=Hello%20Dipa&body=I%20would%20like%20to%20connect%20with%20you." class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+8801722159194" class="social-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
             </div>
+            <span class="footer-contact-text">Chattogram, Bangladesh &bull; +880 1722-159194 &bull; dadipa011@gmail.com</span>
         </section>
     </main>
 
