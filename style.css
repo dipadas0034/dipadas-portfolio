@@ -328,7 +328,10 @@ nav {
     transform: translateY(-5px);
 }
 
-.skill-card i, .achievement-card i {
+.skill-card > i,
+.achievement-card > i,
+.card-header-row > i,
+.project-card-top > i {
     font-size: 2rem;
     color: var(--accent-glow);
     margin-bottom: 0.9rem;
